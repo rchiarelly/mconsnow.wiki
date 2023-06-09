@@ -28,7 +28,12 @@ You can do this by navigating to the XML Import at https://YOURINSTANCE.service-
 - Building Server Directory
     - After acquiring the spigot jar file and moving it to the **Server\\** folder. If you used a version different than 1.18.2 you will need to edit the **Server\runserver.bat** file to reference your version of the spigot jar.
 - Generating and Editing Config Files
-    - Run the server and let it load fully, this will generate the configuration files for the MCOnSNOW Plugin
-    - Once it is fully loaded stop the server (run the **'stop'** command in console)
+    - Run the server by executing the runserver.bat file, it will load for a few seconds then likely close. We now need to accept the eula from Microsoft.    
+    - Open the auto generated **Server\eula.txt** and accept the eula after reviewing the terms
+![image](https://github.com/rchiarelly/mconsnow/assets/4681995/262ef484-fc40-496f-a6ca-4cba9648294a)
+    - Run the server again and let it load fully, this will generate the configuration files for the MCOnSNOW Plugin
+    - Once it is fully loaded stop the server (execute the **'stop'** command in the server console)
     - In the **Server\plugins\MCOnSNOW** directory there will be a **config.yml** file, you will need to update the instance and username/password used for the Minecraft API account
+![image](https://github.com/rchiarelly/mconsnow/assets/4681995/19c43cfc-3d0b-4ed7-9d04-76f354283b7a)
+
     - To disable heartbeating to ServiceNow for picking up catalog requests set the configuration option commandHeartbeatSeconds to 0.
