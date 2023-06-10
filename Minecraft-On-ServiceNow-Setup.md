@@ -35,5 +35,10 @@ You can do this by navigating to the XML Import at https://YOURINSTANCE.service-
     - Once it is fully loaded stop the server (execute the **'stop'** command in the server console)
     - In the **Server\plugins\MCOnSNOW** directory there will be a **config.yml** file, you will need to update the instance and username/password used for the Minecraft API account
 ![image](https://github.com/rchiarelly/mconsnow/assets/4681995/19c43cfc-3d0b-4ed7-9d04-76f354283b7a)
+    - Restart the server and after it comes online you should see debug messages of the REST heartbeat checking the ServiceNow instance for queued commands
+![image](https://github.com/rchiarelly/mconsnow/assets/4681995/5f872822-1bd0-43ac-bfee-ec12ea4042a8)
 
-    - To disable heartbeating to ServiceNow for picking up catalog requests set the configuration option commandHeartbeatSeconds to 0.
+
+
+## Notes
+The way the integration works is the Minecraft server heartbeats to ServiceNow on a regular interval. To disable heartbeating to ServiceNow for picking up catalog requests set the configuration option commandHeartbeatSeconds to 0. This will not disable the integration that writes incidents and CMDB data back to ServiceNow
