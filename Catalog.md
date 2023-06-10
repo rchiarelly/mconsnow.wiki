@@ -1,0 +1,1 @@
+I have added a service portal with the Minecraft catalog that can be accessed from https://<YourInstance>.service-now.com/mc_cat?id=sc_category
