@@ -15,7 +15,8 @@
 9. (Optional) The Minecraft Items table is used for catalog requests, I have a few sample items you can import in the XML file  **SerivceNow\\x_176932_minecra_0_minecraft_item.xml**  
 You can do this by navigating to the XML Import at https://YOURINSTANCE.service-now.com/now/nav/ui/classic/params/target/upload.do%3Fsysparm_referring_url%3Dx_176932_minecra_0_minecraft_item_list.do%26sysparm_target%3Dx_176932_minecra_0_minecraft_item  
 ![image](https://user-images.githubusercontent.com/4681995/183297726-c5457541-a241-47ce-967e-21a2cfdc2a80.png)
-
+10. (Optional) Add the "Minecraft" channel to incidents. This is used to categorize the incidents created by the integration.
+You can do this by navigating to any XML Import and uploading the "sys_choice_incident-Minecraft.xml" file
 
 ## Minecraft Server Setup
 - Obtaining Spigot Server Jar
