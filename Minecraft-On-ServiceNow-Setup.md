@@ -20,8 +20,8 @@ You can do this by navigating to any XML Import and uploading the "sys_choice_in
 
 ## Minecraft Server Setup
 - Obtaining Spigot Server Jar
-    - The server will need to have Java 17+, You can use OpenJDK if you prefer. You will need to setup proper environmental variables.
-    - Download SpigotBuildTools (https://hub.spigotmc.org/jenkins/job/BuildTools/) Using the latest stable build should be fine, this has been tested with 1.19.4
+    - The server will need to have Java 25+, You can use OpenJDK if you prefer. You will need to setup proper environmental variables.
+    - Download Spigot BuildTools (https://hub.spigotmc.org/jenkins/job/BuildTools/) Using the latest stable build should be fine, this has been tested with BuildTools 201 for Minecraft 26.3
     - Following instructions at https://www.spigotmc.org/wiki/spigot-installation/ setup the Spigot server as normal.
     - Copy the final **spigot-1.XX.X.jar** file generated from the previous step to the **Server\\** folder. We no longer need the other files created with the BuildTools
 ![image](https://github.com/rchiarelly/mconsnow/assets/4681995/9aa04970-7e89-4b94-bbda-0f6e0d580041)
